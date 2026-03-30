@@ -1,0 +1,24 @@
+{
+  "name": "expresss_skill4",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shradha0202/expresss_skill4.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/shradha0202/expresss_skill4/issues"
+  },
+  "homepage": "https://github.com/shradha0202/expresss_skill4#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
